@@ -61,11 +61,13 @@
   .hero h1 {
     margin-top: clamp(90px, 15vw, 164px);
     font-size: clamp(34px, 10vw, 104px);
-    font-weight: 800; letter-spacing: -0.035em; line-height: 1.02;
+    font-weight: 800; letter-spacing: -0.025em; line-height: 1.02;
   }
+  .hero h1 .k-o { letter-spacing: -0.09em; }
+  .hero h1 .k-ap { letter-spacing: -0.15em; }
   .hero h1 .dot {
-    display: inline-block; width: .17em; height: .17em; border-radius: 50%;
-    background: var(--green); margin-left: .13em;
+    display: inline-block; width: .173em; height: .173em; border-radius: 50%;
+    background: var(--green); margin-left: .04em; vertical-align: -0.05em;
   }
   .hero .sub {
     margin: 26px auto 0; max-width: 760px;
@@ -111,7 +113,7 @@
   }
   .foot-left { display: flex; align-items: center; gap: 22px; }
   .foot-left img { height: 24px; width: auto; }
-  .foot-left span { font-size: 13px; color: var(--faint); }
+  .foot-left span { font-size: 13px; line-height: 1; color: var(--faint); }
   .foot-right { display: flex; align-items: center; gap: 30px; flex-wrap: wrap; }
   .foot-right a { font-size: 14px; color: var(--ink); opacity: .72; }
   .foot-right a:hover { opacity: 1; }
@@ -146,7 +148,7 @@
 </div>
 
 <section class="band hero">
-  <h1>See who’s around<span class="dot" aria-hidden="true"></span></h1>
+  <h1>See wh<span class="k-o">o</span><span class="k-ap">’</span>s around<span class="dot" aria-hidden="true"></span></h1>
   <p class="sub">Small, ordinary plans nearby — a walk, a coffee, the playground after school.</p>
   <div class="badges" id="get">
     <a href="#" aria-label="Download on the App Store"><img src="assets/apple-badge.svg" alt="Download on the App Store"></a>
