@@ -1,0 +1,42 @@
+/* Shared styles for Common's text pages */
+:root {
+  --cream: #F1F1EC;
+  --ink: #14171C;
+  --muted: #575E68;
+  --faint: #9BA1AA;
+  --hairline: #E4E1D9;
+  --green: #3E9B4F;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+.page { max-width: 680px; margin: 0 auto; padding: 0 24px 80px; }
+header.bar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 40px 0 0;
+}
+header.bar img { height: 13.5px; width: auto; display: block; }
+header.bar a.home { font-size: 14px; font-weight: 600; text-decoration: none; opacity: .72; }
+header.bar a.home:hover { opacity: 1; }
+h1 { font-size: clamp(30px, 5vw, 40px); font-weight: 800; letter-spacing: -0.02em; margin: 72px 0 10px; }
+.updated { font-size: 13.5px; color: var(--faint); margin-bottom: 40px; }
+.lede {
+  font-size: 17px; line-height: 1.65; color: var(--ink);
+  border-left: 3px solid var(--green); padding-left: 18px; margin: 0 0 44px;
+}
+h2 { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; margin: 44px 0 12px; }
+p { font-size: 16px; line-height: 1.7; color: var(--muted); margin-bottom: 14px; }
+ul { margin: 0 0 14px 20px; }
+li { font-size: 16px; line-height: 1.7; color: var(--muted); margin-bottom: 6px; }
+strong { color: var(--ink); font-weight: 600; }
+footer.legal {
+  max-width: 680px; margin: 40px auto 0; padding: 28px 24px 48px;
+  border-top: 1px solid var(--hairline);
+  font-size: 12.5px; color: var(--faint); line-height: 1.6;
+}
+footer.legal a { color: var(--faint); }
